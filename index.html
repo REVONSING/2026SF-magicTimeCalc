@@ -7,19 +7,24 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-title" content="Калькулятор">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=4">
+<link rel="icon" type="image/png" href="apple-touch-icon.png?v=4">
 <title>Калькулятор</title>
 <style>
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;background:#000;color:#fff;width:100%;height:100%;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}body{display:flex;justify-content:center;overflow:hidden}button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}button:active{filter:brightness(1.45)}.app{width:100%;max-width:500px;height:100%;height:100dvh;position:relative;display:flex;flex-direction:column;padding:0 3.7%;padding-bottom:max(6.7vh,calc(env(safe-area-inset-bottom) + 16px))}.toolbar{display:flex;justify-content:space-between;position:absolute;top:calc(env(safe-area-inset-top) + 44px);left:4.7%;right:4.7%}.tool{width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#292929,#1c1c1c);box-shadow:inset 0 1px 1px #5555,inset 0 -1px 1px #6665;display:grid;place-items:center}.tool svg{width:24px;height:24px;fill:none;stroke:#f5f5f5;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.display{margin-top:auto;text-align:right;padding:0 2px 13px;min-height:92px;display:flex;align-items:center;justify-content:flex-end}.value{font-size:70px;font-weight:300;letter-spacing:-2px;line-height:1.16;white-space:nowrap;max-width:100%}.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:min(1.85vw,9px)}.key{aspect-ratio:1;border-radius:50%;background:#333;font-size:clamp(28px,8.8vw,44px);font-weight:400;display:flex;align-items:center;justify-content:center;line-height:1;box-shadow:inset 0 1px 1px #7777,inset 0 -1px 1px #7776;background-image:linear-gradient(145deg,#ffffff03,#00000008)}.key.light{background-color:#5d5d5d}.key.op{background-color:#ff9f00;font-size:clamp(40px,12vw,59px);font-weight:300;box-shadow:inset 0 1px 1px #ffd58170}.key.op.selected{background-color:#fff;color:#ff9f00}.key svg{width:48%;height:48%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.key.sign{font-size:clamp(30px,9vw,46px);font-weight:300}.key.percent{font-size:clamp(34px,10.5vw,53px);font-weight:300}.panel{position:absolute;z-index:5;top:calc(env(safe-area-inset-top) + 98px);left:4.7%;right:4.7%;max-height:38%;overflow:auto;border:1px solid #444;background:#202020f5;border-radius:20px;padding:18px;font-size:16px;box-shadow:0 12px 35px #0009}.panel[hidden]{display:none}.panel h2{font-size:18px;margin:0 0 14px}.entry{padding:10px 0;border-bottom:1px solid #444;overflow-wrap:anywhere;color:#bbb}.entry b{display:block;font-size:23px;color:#fff;font-weight:400;margin-top:4px}.mode{display:block;background:#333;padding:13px;border-radius:12px;width:100%;text-align:left}.muted{color:#aaa}.close{float:right;background:none;font-size:23px;line-height:18px}.toolbar .tool:focus-visible,.key:focus-visible{outline:2px solid white;outline-offset:2px}@media(min-width:540px){.app{padding-left:18px;padding-right:18px}.key{font-size:44px}}@media(max-height:670px){.app{padding-bottom:max(14px,env(safe-area-inset-bottom))}.toolbar{top:calc(env(safe-area-inset-top) + 14px)}.display{min-height:55px;padding-bottom:8px}.value{font-size:56px}.keys{gap:6px}.key{aspect-ratio:1.15}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;background:#000;color:#fff;width:100%;height:100%;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}body{display:flex;justify-content:center;overflow:hidden}button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}button:active{filter:brightness(1.45)}.app{width:100%;max-width:500px;height:100%;height:100dvh;position:relative;display:flex;flex-direction:column;padding:0 3.7%;padding-bottom:max(4.8vh,calc(env(safe-area-inset-bottom) + 8px))}.toolbar{display:flex;justify-content:space-between;position:absolute;top:calc(env(safe-area-inset-top) + 44px);left:4.7%;right:4.7%}.tool{width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#292929,#1c1c1c);box-shadow:inset 0 1px 1px #5555,inset 0 -1px 1px #6665;display:grid;place-items:center}.tool svg{width:24px;height:24px;fill:none;stroke:#f5f5f5;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.display{flex-direction:column;align-items:stretch;overflow:hidden;margin-top:auto;text-align:right;padding:0 2px 13px;min-height:92px;display:flex;align-items:center;justify-content:flex-end}.value{display:block;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;flex:1;min-width:0;text-align:right;font-variant-numeric:lining-nums tabular-nums;font-size:70px;font-weight:300;letter-spacing:-2px;line-height:1.16;white-space:nowrap;max-width:100%}.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:min(1.85vw,9px)}.key{aspect-ratio:1;border-radius:50%;background:#333;font-size:clamp(28px,8.8vw,44px);font-weight:400;display:flex;align-items:center;justify-content:center;line-height:1;box-shadow:inset 0 1px 1px #7777,inset 0 -1px 1px #7776;background-image:linear-gradient(145deg,#ffffff03,#00000008)}.key.light{background-color:#5d5d5d}.key.op{background-color:#ff9f00;font-size:clamp(40px,12vw,59px);font-weight:300;box-shadow:inset 0 1px 1px #ffd58170}.key.op.selected{background-color:#fff;color:#ff9f00}.key svg{width:48%;height:48%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.key.sign{font-size:clamp(30px,9vw,46px);font-weight:300}.key.percent{font-size:clamp(34px,10.5vw,53px);font-weight:300}.panel{position:absolute;z-index:5;top:calc(env(safe-area-inset-top) + 98px);left:4.7%;right:4.7%;max-height:38%;overflow:auto;border:1px solid #444;background:#202020f5;border-radius:20px;padding:18px;font-size:16px;box-shadow:0 12px 35px #0009}.panel[hidden]{display:none}.panel h2{font-size:18px;margin:0 0 14px}.entry{padding:10px 0;border-bottom:1px solid #444;overflow-wrap:anywhere;color:#bbb}.entry b{display:block;font-size:23px;color:#fff;font-weight:400;margin-top:4px}.mode{display:block;background:#333;padding:13px;border-radius:12px;width:100%;text-align:left}.muted{color:#aaa}.close{float:right;background:none;font-size:23px;line-height:18px}.toolbar .tool:focus-visible,.key:focus-visible{outline:2px solid white;outline-offset:2px}@media(min-width:540px){.app{padding-left:18px;padding-right:18px}.key{font-size:44px}}@media(max-height:670px){.app{padding-bottom:max(14px,env(safe-area-inset-bottom))}.toolbar{top:calc(env(safe-area-inset-top) + 14px)}.display{min-height:55px;padding-bottom:8px}.value{font-size:56px}.keys{gap:6px}.key{aspect-ratio:1.15}}
+.result-expression{font-size:28px;line-height:1.25;color:#85858a;white-space:nowrap;overflow-x:auto;scrollbar-width:none;text-align:right;padding-bottom:12px;flex:none;min-height:0;letter-spacing:-.6px}.result-expression[hidden]{display:none}.result-expression::-webkit-scrollbar,.value::-webkit-scrollbar{display:none}.value{flex:0 0 auto}
+#modes{position:relative}#modes.armed:after{content:"";position:absolute;bottom:5px;left:calc(50% - 1.5px);width:3px;height:3px;border-radius:50%;background:#ff9f00}
+#modes.armed.reveal-ready:after{background:#fff}
 </style>
 </head>
 <body>
-<main class="app" aria-label="Калькулятор">
+<main data-version="7" class="app" aria-label="Калькулятор">
 <header class="toolbar">
 <button class="tool" id="history" aria-label="История"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="M12 5.5v7H7"/></svg></button>
 <button class="tool" id="modes" aria-label="Режим калькулятора"><svg viewBox="0 0 24 24"><rect x="5.3" y="2.4" width="13.4" height="19.2" rx="2"/><path d="M8 6h8v4H8z"/><g stroke-width="2.4"><path d="M8.5 13h0m3.5 0h0m3.5 0h0M8.5 16.3h0m3.5 0h0m3.5 0h0m-7 3.2h0m3.5 0h0m3.5 0h0"/></g></svg></button>
 </header>
 <section class="panel" id="panel" hidden></section>
-<div class="display"><output class="value" id="value" aria-live="polite">0</output></div>
+<div class="display"><div class="result-expression" id="resultExpression" hidden></div><output class="value" id="value" aria-live="polite">0</output></div>
 <div class="keys">
 <button class="key light" data-action="back" aria-label="Удалить цифру"><svg viewBox="0 0 28 28"><path d="M10 5h13a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H10L2 14z"/><path d="m12 10 8 8m0-8-8 8"/></svg></button>
 <button class="key light" data-action="clear">AC</button>
@@ -32,37 +37,147 @@
 </div>
 </main>
 <script>
-// The performance follows: four digits, +, five digits, +, hidden digit taps, =.
-// The first hidden tap freezes both the correction and target, preserving arithmetic.
 const output=document.getElementById('value'),panel=document.getElementById('panel');
-let input='0',step=1,first=0,sum=0,target=null,correction=null,entries=[],finished=false;
+const clearButton=document.querySelector('[data-action="clear"]');
+const resultExpression=document.getElementById('resultExpression');
+let lastExpression='';
+let input='0',left=null,pending=null,waiting=false,finished=false,repeat=null,percentRate=null,entries=[],selected=null,empty=true,tokens=[];
+let magicEnabled=false;
+let magic={phase:0,first:0,second:0,third:0,base:0,target:null,correction:null,taps:0,released:false};
 function targetAt(date=new Date()){
  const d=new Date(date.getTime());if(d.getSeconds()>=40)d.setMinutes(d.getMinutes()+1);
  return Number(String(d.getMonth()+1)+String(d.getDate()).padStart(2,'0')+String(d.getHours()).padStart(2,'0')+String(d.getMinutes()).padStart(2,'0'));
 }
-function render(){output.textContent=input.replace('.',',');output.style.fontSize=input.length>7?Math.max(29,70-(input.length-7)*6)+'px':'';}
-function reset(){input='0';step=1;first=0;sum=0;target=null;correction=null;finished=false;document.querySelectorAll('.selected').forEach(b=>b.classList.remove('selected'));render();}
+function disarm(){magic.phase=0;magicEnabled=false;}
+function numberText(n){return Number.isFinite(n)?String(Number(n.toPrecision(12))):'Ошибка';}
+function calculate(a,op,b){if(op==='+')return a+b;if(op==='-')return a-b;if(op==='*')return a*b;if(op==='/')return b===0?NaN:a/b;return b;}
+function evaluate(values){
+ const parts=[values[0]];for(let i=1;i<values.length;i+=2){const op=values[i],n=values[i+1];if(op==='*'||op==='/')parts[parts.length-1]=calculate(parts[parts.length-1],op,n);else parts.push(op,n);}
+ let n=parts[0];for(let i=1;i<parts.length;i+=2)n=calculate(n,parts[i],parts[i+1]);return n;
+}
+function formatOperand(value){
+ const str=String(value),parts=str.split('.');let text=parts[0].replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');if(parts.length>1)text+=','+parts[1];return text;
+}
+function render(){
+ const signs={'+':'+','-':'−','*':'×','/':'÷'};
+ document.getElementById('modes').classList.toggle('armed',magicEnabled);
+ document.getElementById('modes').classList.toggle('reveal-ready',magic.phase===4&&magic.released);
+ let text;
+ if(pending&&tokens.length){
+  const visible=waiting?tokens:tokens.concat(input);
+  text=visible.map((value,i)=>i%2===1?signs[value]:formatOperand(value)).join('');
+  output.style.fontSize='';
+ }else{
+  text=formatOperand(input);
+  output.style.fontSize=text.length>9?Math.max(25,70-(text.length-9)*4.7)+'px':'';
+ }
+ output.textContent=text;
+ resultExpression.hidden=!finished||!lastExpression;resultExpression.textContent=lastExpression;resultExpression.scrollLeft=resultExpression.scrollWidth;
+ output.scrollLeft=output.scrollWidth;
+ clearButton.textContent=empty||finished?'AC':'C';
+ document.querySelectorAll('[data-op]').forEach(b=>b.classList.toggle('selected',b.dataset.op===selected));
+}
+function reset(){lastExpression='';input='0';left=null;pending=null;waiting=false;finished=false;repeat=null;percentRate=null;selected=null;empty=true;tokens=[];magicEnabled=false;magic={phase:0,first:0,second:0,third:0,base:0,target:null,correction:null,taps:0,released:false};render();}
+function armMagic(){reset();magicEnabled=true;magic.phase=1;panel.hidden=true;render();}
+function fillCorrection(){
+ if(magic.target===null){magic.target=targetAt();magic.correction=magic.target-magic.base;}
+ input=String(magic.correction);waiting=false;finished=false;empty=false;selected=null;render();
+}
+function guardGuest(key){
+ if(magic.phase!==4)return false;
+ if(magic.released&&key==='equal')return false;
+ fillCorrection();return true;
+}
+function releaseGuest(){if(magic.phase!==4)return;fillCorrection();magic.released=true;panel.hidden=true;render();}
 function digit(n){
- if(finished)reset();
- if(step===3){if(target===null){target=targetAt();correction=target-sum;}input=String(correction);render();return;}
- const limit=step===1?4:5;if(input==='0')input=n;else if(input.length<limit)input+=n;
- document.querySelectorAll('.selected').forEach(b=>b.classList.remove('selected'));render();
+ if(guardGuest('digit'))return;
+ if(finished&&magic.phase==='product')disarm();
+ if(waiting||finished||input==='Ошибка'){input=n;waiting=false;finished=false;percentRate=null;}
+ else if(input.replace(/[-.]/g,'').length<12)input=input==='0'?n:input==='-0'?'-'+n:input+n;
+ selected=null;empty=false;render();
 }
-function add(){
- if(step===1&&/^\d{4}$/.test(input)){first=Number(input);step=2;input='0';}
- else if(step===2&&/^\d{5}$/.test(input)){sum=first+Number(input);step=3;input='0';}
- render();
+function trackOperation(op){
+ if(!magicEnabled)return;
+ const m=magic;
+ if(m.phase===1&&op==='*'&&/^\d{3}$/.test(input)){m.first=Number(input);m.phase=2;return;}
+ if(m.phase===2&&op==='+'&&/^\d{2}$/.test(input)&&!waiting){m.second=Number(input);m.phase=3;return;}
+ if(m.phase==='product'&&op==='+'){m.phase=3;return;}
+ if(m.phase===3&&op==='+'&&/^\d{5}$/.test(input)&&!waiting){m.third=Number(input);m.base=m.first*m.second+m.third;m.phase=4;return;}
+ disarm();
 }
-function equal(){if(step!==3)return;if(target===null){target=targetAt();correction=target-sum;}entries.unshift({expression:first+' + '+(sum-first)+' + '+correction,result:target});entries=entries.slice(0,20);input=String(target);finished=true;render();}
+function operation(op){
+ if(guardGuest('operator'))return;
+ if(input==='Ошибка')return;
+ if(waiting&&pending){if(op!==pending)disarm();pending=op;tokens[tokens.length-1]=op;selected=op;render();return;}
+ trackOperation(op);
+ const n=Number(input);
+ if(pending&&left!==null)tokens.push(n);else tokens=[n];left=evaluate(tokens);input=numberText(left);tokens.push(op);
+ pending=op;waiting=true;finished=false;repeat=null;percentRate=null;selected=op;empty=false;render();
+}
+function equal(){
+ if(guardGuest('equal'))return;
+ if(input==='Ошибка')return;
+ const m=magic;
+ if(m.phase===2&&pending==='*'&&!waiting&&/^\d{2}$/.test(input)){m.second=Number(input);m.phase='product';}
+ else if(m.phase===4){if(m.target===null||input!==String(m.correction))disarm();else disarm();}
+ else disarm();
+ let a,b,op,rate=null;
+ if(pending){a=left;b=Number(input);op=pending;rate=percentRate;repeat={op,b,rate};}
+ else if(repeat){a=Number(input);op=repeat.op;rate=repeat.rate;b=rate!==null&&(op==='+'||op==='-')?a*rate:repeat.b;}
+ else{render();return;}
+ const expressionTokens=pending?tokens.concat(b):[a,op,b];const result=evaluate(expressionTokens);input=numberText(result);
+ const signs={'+':'+','-':'−','*':'×','/':'÷'};
+ lastExpression=expressionTokens.map((v,i)=>i%2===1?signs[v]:formatOperand(v)).join('');
+ entries.unshift({expression:expressionTokens.map(v=>signs[v]||String(v)).join(' '),result:input});entries=entries.slice(0,30);
+ left=null;pending=null;tokens=[];waiting=false;finished=true;percentRate=null;selected=null;empty=false;render();
+}
+function action(a){
+ if(guardGuest(a))return;
+ if(a==='equal'){equal();return;}
+ if(a==='clear'){
+  if(empty||finished){reset();return;}
+  disarm();input='0';waiting=false;finished=false;percentRate=null;selected=null;empty=true;render();return;
+ }
+ if(input==='Ошибка'){reset();return;}
+ disarm();selected=null;
+ if(a==='back'){
+  if(finished){input='0';finished=false;repeat=null;}
+  else if(!waiting)input=input.slice(0,-1);
+  if(input===''||input==='-'||input==='-0')input='0';percentRate=null;
+ }
+ if(a==='decimal'){if(waiting||finished){input='0';waiting=false;finished=false;}if(!input.includes('.'))input+='.';percentRate=null;}
+ if(a==='sign'){input=input.startsWith('-')?input.slice(1):'-'+input;waiting=false;finished=false;}
+ if(a==='percent'){
+  const rate=Number(input)/100;input=numberText(pending&&(pending==='+'||pending==='-')?left*rate:rate);percentRate=rate;waiting=false;finished=false;
+ }
+ empty=input==='0';render();
+}
+function showPanel(kind){
+ if(!panel.hidden&&panel.dataset.kind===kind){panel.hidden=true;return;}panel.dataset.kind=kind;panel.hidden=false;panel.replaceChildren();
+ const close=document.createElement('button');close.className='close';close.textContent='×';close.setAttribute('aria-label','Закрыть');close.onclick=()=>panel.hidden=true;panel.append(close);
+ const title=document.createElement('h2');title.textContent=kind==='history'?'История':'Калькулятор';panel.append(title);
+ if(kind==='history'){
+  if(!entries.length){const p=document.createElement('p');p.className='muted';p.textContent='Нет истории';panel.append(p);}
+  for(const e of entries){const row=document.createElement('div');row.className='entry';row.textContent=e.expression+' =';const b=document.createElement('b');b.textContent=String(e.result).replace('.',',');row.append(b);panel.append(row);}
+ }else{const mode=document.createElement('button');mode.className='mode';mode.textContent='✓ Базовый';mode.onclick=()=>panel.hidden=true;panel.append(mode);const version=document.createElement('p');version.className='muted';version.textContent='Версия 7';panel.append(version);}
+}
+// A short clear removes the current entry; holding clear/delete resets everything.
+let holdTimer=null,held=false;
 document.querySelectorAll('[data-digit]').forEach(b=>b.addEventListener('click',()=>digit(b.dataset.digit)));
-document.querySelectorAll('[data-op]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.op==='+'){add();b.classList.add('selected');}}));
-document.querySelectorAll('[data-action]').forEach(b=>b.addEventListener('click',()=>{
- const a=b.dataset.action;if(a==='clear')reset();if(a==='equal'){equal();document.querySelectorAll('.selected').forEach(x=>x.classList.remove('selected'));}
- if(a==='back'&&step!==3&&!finished){input=input.slice(0,-1)||'0';render();}
-}));
-function showPanel(kind){if(!panel.hidden&&panel.dataset.kind===kind){panel.hidden=true;return;}panel.dataset.kind=kind;panel.hidden=false;panel.replaceChildren();const close=document.createElement('button');close.className='close';close.textContent='×';close.setAttribute('aria-label','Закрыть');close.onclick=()=>panel.hidden=true;panel.append(close);const title=document.createElement('h2');title.textContent=kind==='history'?'История':'Калькулятор';panel.append(title);if(kind==='history'){if(!entries.length){const p=document.createElement('p');p.className='muted';p.textContent='Нет истории';panel.append(p);}for(const e of entries){const row=document.createElement('div');row.className='entry';row.textContent=e.expression+' =';const b=document.createElement('b');b.textContent=e.result;row.append(b);panel.append(row);}}else{const mode=document.createElement('button');mode.className='mode';mode.textContent='✓ Базовый';mode.onclick=()=>panel.hidden=true;panel.append(mode);}}
-document.getElementById('history').onclick=()=>showPanel('history');document.getElementById('modes').onclick=()=>showPanel('modes');
-document.addEventListener('keydown',e=>{if(/^\d$/.test(e.key))digit(e.key);if(e.key==='+')add();if(e.key==='Enter'||e.key==='=')equal();if(e.key==='Escape')reset();});
+document.querySelectorAll('[data-op]').forEach(b=>b.addEventListener('click',()=>operation(b.dataset.op)));
+document.querySelectorAll('[data-action]').forEach(b=>{
+ const a=b.dataset.action;
+ if(a==='clear'||a==='back'){
+  b.addEventListener('pointerdown',()=>{held=false;holdTimer=setTimeout(()=>{held=true;if(!guardGuest('clear'))reset();},550);});
+  ['pointerup','pointercancel','pointerleave'].forEach(type=>b.addEventListener(type,()=>clearTimeout(holdTimer)));
+ }
+ b.addEventListener('click',()=>{if(held){held=false;return;}action(a);});
+});
+document.getElementById('history').onclick=()=>{if(!guardGuest('history'))showPanel('history');};const modesButton=document.getElementById('modes');let armTimer=null,armHeld=false;
+modesButton.addEventListener('pointerdown',()=>{armHeld=false;armTimer=setTimeout(()=>{armHeld=true;if(magic.phase===4)releaseGuest();else armMagic();},1200);});
+['pointerup','pointercancel','pointerleave'].forEach(type=>modesButton.addEventListener(type,()=>clearTimeout(armTimer)));
+modesButton.onclick=()=>{if(armHeld){armHeld=false;return;}if(!guardGuest('modes'))showPanel('modes');};
+document.addEventListener('keydown',e=>{if(/^\d$/.test(e.key))digit(e.key);else if(['+','-','*','/'].includes(e.key))operation(e.key);else if(e.key==='Enter'||e.key==='=')equal();else if(e.key==='Escape')reset();else if(e.key==='Backspace')action('back');else if(e.key==='.'||e.key===',')action('decimal');else if(e.key==='%')action('percent');});
 render();
 </script>
 </body>
